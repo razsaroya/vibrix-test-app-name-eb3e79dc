@@ -1,0 +1,11 @@
+
+node_modules/
+.expo/
+dist/
+.expo-shared/
+*.log
+.DS_Store
+.env.local
+.env
+*.backup.*
+.vibe/ignored/

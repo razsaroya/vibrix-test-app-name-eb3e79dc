@@ -1,0 +1,23 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "jsx": "react-jsx",
+    "sourceMap": true,
+    "inlineSourceMap": false,
+    "sourceRoot": "",
+    "skipLibCheck": true,
+
+    "baseUrl": ".",
+    "paths": {
+      "~/*": ["src/*"],
+      "@/components/*": ["components/*"],
+      "@/store/*": ["store/*"],
+      "@/store": ["store"]
+    }
+  },
+  "exclude": [
+    "node_modules",
+    "../../../node_modules"
+  ]
+}

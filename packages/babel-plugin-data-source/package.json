@@ -1,0 +1,26 @@
+{
+  "name": "@vibeappbuilder/babel-plugin-data-source",
+  "version": "1.0.0",
+  "description": "Babel plugin to add data-source attributes to JSX elements for development tracking",
+  "main": "index.js",
+  "keywords": [
+    "babel",
+    "plugin",
+    "jsx",
+    "data-source",
+    "development",
+    "debugging"
+  ],
+  "author": "VibeAppBuilder Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "peerDependencies": {
+    "@babel/core": "^7.0.0"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ]
+}

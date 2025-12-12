@@ -1,0 +1,54 @@
+{
+  "name": "@vibeappbuilder/framewire",
+  "version": "1.0.0",
+  "description": "A lightweight iframe-based visual editor for web pages",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "visual-editor",
+    "iframe",
+    "wysiwyg",
+    "editor",
+    "web-editor"
+  ],
+  "author": "VibeAppBuilder",
+  "license": "MIT",
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-typescript": "^11.1.5",
+    "@types/jest": "^29.5.8",
+    "eslint": "^8.54.0",
+    "@typescript-eslint/eslint-plugin": "^6.12.0",
+    "@typescript-eslint/parser": "^6.12.0",
+    "jest": "^29.7.0",
+    "rollup": "^4.6.1",
+    "typescript": "^5.3.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vibeappbuilder/framewire.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vibeappbuilder/framewire/issues"
+  },
+  "homepage": "https://github.com/vibeappbuilder/framewire#readme"
+}
